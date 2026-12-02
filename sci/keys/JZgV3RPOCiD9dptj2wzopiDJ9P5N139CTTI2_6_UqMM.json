@@ -1,0 +1,1 @@
+{"schema":"sci-key-claim/0.1","public_key":{"kty":"OKP","crv":"Ed25519","x":"JZgV3RPOCiD9dptj2wzopiDJ9P5N139CTTI2_6_UqMM"},"account":{"type":"github","id":"alexander-brady"},"expires":"2027-03-02T08:24:03Z","name":"Alexander Brady"}
